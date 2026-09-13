@@ -22,10 +22,10 @@ public class Order {
     @JoinColumn(name = "product_id")
     private Product product;
 
-    // ✅ Default constructor
+    //  Default constructor
     public Order() {}
 
-    // ✅ Correct constructor
+    // Correct constructor
     public Order(Long id, User user, Product product, int quantity) {
         this.id = id;
         this.user = user;
@@ -33,7 +33,7 @@ public class Order {
         this.quantity = quantity;
     }
 
-    // ✅ Getters & Setters
+    //  Getters & Setters
 
     public Long getId() {
         return id;
